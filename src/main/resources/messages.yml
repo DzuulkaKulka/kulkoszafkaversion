@@ -1,0 +1,153 @@
+adminSzafkaNoPermission:
+  type: CHAT
+  message: '&cNie masz uprawnień do tej komendy.'
+
+adminSzafkaReloaded:
+  type: CHAT
+  message: '&aPrzeładowano konfigurację szafki.'
+
+adminSzafkaUsageGeneral:
+  type: CHAT
+  message:
+    - '&eDostępne komendy /aszafka:'
+    - '&8» &f/aszafka reload'
+    - '&8» &f/aszafka panel'
+    - '&8» &f/aszafka give <pet|costume> <id> <czas> <gracz>'
+    - '&8» &f/aszafka player <gracz>'
+
+adminSzafkaGiveUsage:
+  type: CHAT
+  message: '&cUżycie: /aszafka give <pet|costume> <id> <czas> <gracz>'
+
+adminSzafkaTimeUsage:
+  type: CHAT
+  message: '&cPrzykład czasu: 7d, 12h, 30m, 7d albo INFINITY.'
+
+adminSzafkaInvalidKind:
+  type: CHAT
+  message: '&cTyp musi być równy pet albo costume.'
+
+adminSzafkaCosmeticNotFound:
+  type: CHAT
+  message: '&cNie znaleziono: {id}'
+
+adminSzafkaPlayerOffline:
+  type: CHAT
+  message: '&cgracz {player} nie jest online'
+
+adminSzafkaInvalidDuration:
+  type: CHAT
+  message: '&cNiepoprawny format czasu: {input}'
+
+adminSzafkaGiven:
+  type: CHAT
+  message: '&aNadano {kind} &f{id} &agraczowi &f{player}&a.'
+
+commandOnlyPlayer:
+  type: CHAT
+  message: '&cTa komenda jest dostępna tylko dla gracza.'
+
+cosmeticItemExpired:
+  type: CHAT
+  message: '&cTen przedmiot już wygasł.'
+
+cosmeticNoSpaceForOldActive:
+  type: CHAT
+  message: '&cNie masz miejsca w ekwipunku na stary {kind}.'
+
+wardrobePetEquipped:
+  type: CHAT
+  message: '&aZałożono peta &f{name}&a.'
+
+wardrobeCostumeEquipped:
+  type: CHAT
+  message: '&aZałożono kostium &f{name}&a.'
+
+wardrobeCostumeInfiniteNoExtend:
+  type: CHAT
+  message: '&cKostiumu na zawsze nie można przedłużać.'
+
+wardrobePetInfiniteNoExtend:
+  type: CHAT
+  message: '&cPeta na zawsze nie można przedłużać.'
+
+economyProviderUnavailable:
+  type: CHAT
+  message: '&cNie znaleziono działającej ekonomii.'
+
+wardrobeExtendNotEnoughMoney:
+  type: CHAT
+  message: '&cNie masz wystarczająco pieniędzy, aby przedłużyć {kind}. Potrzebujesz &f{price}$&c, a masz &f{balance}$&c.'
+
+wardrobeExtended:
+  type: TITLE_SUBTITLE
+  message:
+    - '&aPrzedłużono {kind}!'
+    - '&7Dodano &f{days}d&7 za &e{price}$&7. Wygasa: &f{expiry_date}'
+
+wardrobeNothingEquipped:
+  type: CHAT
+  message: '&cNie masz nic założonego.'
+
+wardrobeNoInventorySpace:
+  type: CHAT
+  message: '&cNie masz miejsca w ekwipunku.'
+
+wardrobeCostumeUnequipped:
+  type: CHAT
+  message: '&aZdjęto kostium.'
+
+wardrobePetUnequipped:
+  type: CHAT
+  message: '&aZdjęto peta.'
+
+adminWardrobeNothingEquipped:
+  type: CHAT
+  message: '&cGracz &f{player} &cnie ma założonego tego {kind}.'
+
+adminWardrobeNoInventorySpace:
+  type: CHAT
+  message: '&cNie masz miejsca w ekwipunku, aby przyjąć ten przedmiot.'
+
+adminWardrobeUnequipped:
+  type: CHAT
+  message: '&aZdjąłeś {kind} graczowi &f{player}&a. Przedmiot trafił do twojego ekwipunku.'
+
+adminWardrobeTargetNotice:
+  type: CHAT
+  message: '&cAdministrator zdjął ci założony {kind}.'
+
+adminSzafkaPanelDurationPrompt:
+  type: CHAT
+  message:
+    - '&eWybrano {kind} &f{cosmetic}&e.'
+    - '&7Wpisz na czacie czas, np. &f7d&7, &f12h&7, &f30m&7 lub &fINFINITY&7.'
+    - '&7Aby anulować, wpisz &fcancel&7.'
+
+adminSzafkaPanelCancelled:
+  type: CHAT
+  message: '&cAnulowano wybieranie czasu dla kostiumu.'
+
+adminSzafkaPanelGiven:
+  type: CHAT
+  message: '&aDodano {kind} &f{cosmetic} &ana czas &f{duration}&a do twojego ekwipunku.'
+
+economyMoneyRobbed:
+  type: ACTIONBAR
+  message: '&aUkradłeś &f{amount}$ &aod gracza &f{VICTIM}&a.'
+
+economyMoneyStolen:
+  type: ACTIONBAR
+  message: '&cGracz &4{ATTACKER} &cukradł ci &f{amount}$&c.'
+
+versionCheckerLatest:
+  type: CHAT
+  message: '&aMasz najnowszą wersję pluginu.'
+
+versionCheckerOutdated:
+  type: CHAT
+  message: '&cZaktualizuj plugin, twoja wersja: &f{your_version}&c, najnowsza wersja: &f{latest_version}'
+
+versionCheckerUnavailable:
+  type: CHAT
+  message: '&eNie udało się sprawdzić najnowszej wersji pluginu. Twoja wersja: &f{your_version}'

@@ -1,0 +1,80 @@
+﻿kostium_mima:
+  id: mima
+  item:
+    material: LEATHER_CHESTPLATE:000000
+    name: '&7Kostium &5mima'
+    nameWithTime: '&7Kostium &5mima &7na czas &d{time}'
+    glow: false
+    customModelData: 0
+    lore:
+      - '&8Unikatowa wersja!'
+      - '&7Został on wydany w trakcie &fwydarzenia'
+      - '&fcyrkowego 2025&7.'
+      - ''
+      - '&7Dzięki temu przedmiotowi otrzymasz'
+      - '&funikatowy &7wygląd oraz &fepickie &7bonusy'
+      - ''
+      - '&7Lista bonusów:'
+      - ' &8» &cLustro bólu&7, które przenosi obrażenia'
+      - ' &7otrzymane na &ewroga &8(3x shift)'
+      - ' &8» &c11% &7dodatkowych obrażeń'
+      - ' &8» &4+4 &7serc'
+  costumeArmor:
+    helmet:
+      material: PLAYER_HEAD
+      value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjUxMmE3ZWI2ZDMxNmU2NDNmMWViM2FhMDU1NDAxMDQ1ZmE3NDA4NmZiOGMzMmFiZWNhMmFhMzVhMTE3OWIifX19
+    chestplate:
+      material: LEATHER_CHESTPLATE
+      color: '000000'
+    leggings:
+      material: LEATHER_LEGGINGS
+      color: FFFFFF
+    boots:
+      material: LEATHER_BOOTS
+      color: '000000'
+  powers:
+    mirrorPain:
+      value: 1.0
+      requiredSneaks: 3
+      activationWindowSeconds: 3
+      activeDurationSeconds: 10
+      cooldownSeconds: 60
+      reflectDamage: 40.0
+      reflectKnockbackMultiplier: 0.2
+    damageIncrease: 11.0
+    healthBoost: 4.0
+  effects:
+    - ''
+  permissions: []
+messages:
+  mirrorPainActivated:
+    type: SUBTITLE
+    message: '&7Aktywowałeś moc &5mima&7!'
+  mirrorPainActive:
+    type: BOSSBAR
+    barColor: PURPLE
+    barStyle: SOLID
+    durationTicks: 60
+    message: '&7Moc &5mima &7jest aktywna jeszcze przez &5{seconds}s'
+  mirrorPainReflectedAttacker:
+    type: TITLE_SUBTITLE
+    message:
+      - '&7Moc &5mima&7!'
+      - '&5{reflector} &7odbił twoje uderzenie!'
+  mirrorPainReflectedVictim:
+    type: TITLE_SUBTITLE
+    message:
+      - '&7Moc &5mima&7!'
+      - '&7odbiłeś uderzenie &5{attacker}&7!'
+  mirrorPainBar:
+    type: BOSSBAR
+    barColor: PINK
+    barStyle: SOLID
+    durationTicks: 60
+    message: '&7Kliknij &dshift &7jeszcze &5{remaining} &7razy, aby aktywować moc &5mima&7! &8(&d{seconds}s&8)'
+  mirrorPainCooldown:
+    type: BOSSBAR
+    barColor: RED
+    barStyle: SOLID
+    durationTicks: 60
+    message: '&7Moc &5mima &7będzie dostępna za &5{time}s'

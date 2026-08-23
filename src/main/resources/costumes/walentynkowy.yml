@@ -1,0 +1,42 @@
+﻿kostium_walentynkowy:
+  id: walentynkowy
+  item:
+    material: LEATHER_CHESTPLATE:F66295
+    name: '&7Kostium &dwalentynkowy'
+    nameWithTime: '&7Kostium &dwalentynkowy &7na czas &5{time}'
+    glow: false
+    customModelData: 0
+    lore:
+      - '&8Unikatowa wersja!'
+      - '&7Został on wydany jako pierwszy z historii serwerow'
+      - '&7w dniu &aWalentynek (2025)&7, aby uczcić miłość!'
+      - ''
+      - '&7Dzięki temu przedmiotowi otrzymasz'
+      - '&funikatowy &7wygląd oraz &fepickie &7bonusy'
+      - ''
+      - '&7Lista bonusów:'
+      - ' &8» &e100% &7odporności od upadku'
+      - ' &8» &4+5 &7serc'
+      - ' &8» &c12% &7dodatkowych obrażeń'
+      - ' &8» &b+5% &7obrony'
+  costumeArmor:
+    helmet:
+      material: PLAYER_HEAD
+      value: ewogICJ0aW1lc3RhbXAiIDogMTczOTU2ODEzODgzNiwKICAicHJvZmlsZUlkIiA6ICJjNjI5MzRjYmE5YTE0NjYwYTk3NTk0YjNlMjQ0ZjhhOSIsCiAgInByb2ZpbGVOYW1lIiA6ICJBQUFycm9iYSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS80ZGUyMGRkYjJjN2NhZDJhMjc3ZjFhOTE3NTk1MTg5N2Y3NTNjMTE4MDE5YTVmZDQyMDc1OWQ2MzE1ODdlNDNhIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=
+    chestplate:
+      material: LEATHER_CHESTPLATE
+      color: F66295
+    leggings:
+      material: LEATHER_LEGGINGS
+      color: F66295
+    boots:
+      material: LEATHER_BOOTS
+      color: F66295
+  powers:
+    fallDamageReduction: 100.0
+    healthBoost: 5.0
+    damageIncrease: 12.0
+    damageProtection: 5.0
+  effects:
+    - ''
+  permissions: []

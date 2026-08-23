@@ -1,0 +1,40 @@
+name: KulkoSzafka
+version: '0.1.6'
+main: xyz.kulka.KulkoSzafka
+api-version: '1.21'
+load: STARTUP
+authors: [ Kulka ]
+website: dzulek.xyz
+permissions:
+  kulkoszafka.admin:
+    default: op
+dependencies:
+  server:
+    packetevents:
+      load: BEFORE
+      required: true
+      join-classpath: true
+    Vault:
+      load: BEFORE
+      required: false
+      join-classpath: false
+    Essentials:
+      load: BEFORE
+      required: false
+      join-classpath: false
+    EssentialsX:
+      load: BEFORE
+      required: false
+      join-classpath: false
+    EssentialsLite:
+      load: BEFORE
+      required: false
+      join-classpath: false
+    CMI:
+      load: BEFORE
+      required: false
+      join-classpath: false
+    Kulka-Economy:
+      load: BEFORE
+      required: false
+      join-classpath: false

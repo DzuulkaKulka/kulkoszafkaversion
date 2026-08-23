@@ -1,0 +1,19 @@
+﻿pet_aniolek:
+  id: aniolek
+  item:
+    material: PLAYER_HEAD
+    value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjQyODA3Mjk2YjQxOWFmMDYxZjJmOWQzNmRkMTlhODhiZjc1NGQyYWJjODVmNzMxZDQ1ZjJlN2JiYzkyOTk5ZCJ9fX0=
+    hologram: '&7[&bAniołek&7] &f{player}'
+    name: '&7Pet &bAniołek'
+    nameWithTime: '&fPet &bAniołek &fna czas &3{time}'
+    glow: false
+    customModelData: 0
+    lore:
+      - '&8Przedmiot pospolity'
+      - ''
+      - '&fOtrzymujesz następujące bonusy:'
+      - ' &8» &c+2 &7serca'
+  powers:
+    healthBoost: 2.0
+  effects:
+    - ''

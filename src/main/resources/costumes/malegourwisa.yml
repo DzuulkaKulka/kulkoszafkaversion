@@ -1,0 +1,44 @@
+﻿kostium_malegourwisa:
+  id: malegourwisa
+  item:
+    material: LEATHER_CHESTPLATE:FFFF00
+    name: '&7Kostium &fmałego urwisa'
+    nameWithTime: '&7Kostium &fmałego urwisa &7na czas &f{time}'
+    glow: false
+    customModelData: 0
+    lore:
+      - '&8Unikatowa wersja!'
+      - '&7Został on wydany w trakcie &fwydarzenia'
+      - '&fz okazji dnia dziecka 2025&7.'
+      - ''
+      - '&7Dzięki temu przedmiotowi otrzymasz'
+      - '&funikatowy &7wygląd oraz &fepickie &7bonusy'
+      - ''
+      - '&7Lista bonusów:'
+      - ' &8» &7Stały efekt &bszybkości biegania 2'
+      - ' &8» &e50% &7odporności od upadku'
+      - ' &8» &7Po zabiciu gracza kradniesz mu &e3% &7majątku'
+      - ' &8» &c10% &7dodatkowych obrażeń'
+  costumeArmor:
+    helmet:
+      material: PLAYER_HEAD
+      value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTQ2N2IyYThmY2E4YmQxNTljMmUxOTQ3OTQ3YmQxZDU2MmZiYzI3MTZlZmVlNDhkNTU3OTRmZTUzNWVmYmEifX19
+    chestplate:
+      material: LEATHER_CHESTPLATE
+      color: FFFF00
+    leggings:
+      material: LEATHER_LEGGINGS
+      color: 00FF00
+    boots:
+      material: LEATHER_BOOTS
+      color: FFFFFF
+  powers:
+    speedBoost: 2.0
+    fallDamageReduction: 50.0
+    moneyRob:
+      value: 3.0
+      maxAmount: 1600000.0
+    damageIncrease: 10.0
+  effects:
+    - ''
+  permissions: []

@@ -1,0 +1,70 @@
+﻿kostium_prezydenta:
+  id: prezydenta
+  item:
+    material: LEATHER_CHESTPLATE:000000
+    name: '&7Kostium &dprezydenta'
+    nameWithTime: '&7Kostium &dprezydenta &7na czas &5{time}'
+    glow: false
+    customModelData: 0
+    lore:
+      - '&8Unikatowa wersja!'
+      - '&7Został on wydany w trakcie &fwydarzenia'
+      - '&fwyboru prezydenta 2026&7.'
+      - ''
+      - '&7Dzięki temu przedmiotowi otrzymasz'
+      - '&funikatowy &7wygląd oraz &fepickie &7bonusy'
+      - ''
+      - '&7Lista bonusów:'
+      - ' &8» &7Usuwa &cnegatywne efekty &7co 1 sekundę'
+      - ' &8» &4+3 &7serc'
+      - ' &8» &c5% &7dodatkowych obrażeń'
+      - ' &8» &7Po kliknięciu PPM w gracza &aoznaczasz go'
+      - ' &8» &7i zadajesz mu większe obrażenia'
+  costumeArmor:
+    helmet:
+      material: PLAYER_HEAD
+      value: ewogICJ0aW1lc3RhbXAiIDogMTc3NDAyNzU5NzkyMiwKICAicHJvZmlsZUlkIiA6ICI2NWZmOTE4OGQyOTk0NmRkOWU2YWQzNmUzNjY1YmU4MCIsCiAgInByb2ZpbGVOYW1lIiA6ICJTYWdpUExfIiwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzIzZThhOTdmMjU5MWQ2M2M3OWE4M2Y2ZWJiZDI1ZTAxMzlkMjdjZmQyOGI4ZDIwNjhkOGI1N2JiMGYwYTcwYjQiCiAgICB9CiAgfQp9
+    chestplate:
+      material: LEATHER_CHESTPLATE
+      color: '000000'
+    leggings:
+      material: LEATHER_LEGGINGS
+      color: '000000'
+    boots:
+      material: LEATHER_BOOTS
+      color: '000000'
+  powers:
+    lessNegativeEffects: 100.0
+    healthBoost: 3.0
+    damageIncrease: 5.0
+    opponentMark:
+      value: 1.0
+      durationSeconds: 8
+      damageBonusPercent: 20.0
+      cooldownSeconds: 45
+  effects:
+    - ''
+  permissions: []
+messages:
+  markApplied:
+    type: TITLE_SUBTITLE
+    message:
+      - '&7Moc &doznaczenia&7!'
+      - '&7Oznaczyłeś gracza &d{target}&7. Zadajesz mu więcej &cobrażeń&7!'
+  markReceived:
+    type: TITLE_SUBTITLE
+    message:
+      - '&7Moc &doznaczenia&7!'
+      - '&7Zostałeś oznaczony przez &d{marker}&7. Będziesz dostawał więcej &cobrażeń&7!'
+  markActive:
+    type: BOSSBAR
+    barColor: PURPLE
+    barStyle: SOLID
+    durationTicks: 60
+    message: '&7Moc &doznaczenia &7na &d{target} &7jest aktywna jeszcze przez &d{time}s'
+  markCooldown:
+    type: BOSSBAR
+    barColor: YELLOW
+    barStyle: SOLID
+    durationTicks: 60
+    message: '&7Moc &doznaczenia &7będzie dostępna za &d{time}s'

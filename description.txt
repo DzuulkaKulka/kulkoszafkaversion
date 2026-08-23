@@ -1,0 +1,33 @@
+# KulkoSzafka — System Szafki / Wardrobe System
+
+---
+
+## 🇵🇱 Polski
+
+KulkoSzafka to plugin dodający mechanikę szafki inspirowaną polskim serwerem **anarchia.gg**. Gracze mogą zakładać dwa rodzaje cosmetyków — **Pety** oraz **Kostiumy** — które posiadają datę wygaśnięcia i można je przedłużać za walutę serwerową.
+
+**Pety** to encje podążające za graczem z hologramem. **Kostiumy** zastępują wygląd gracza niestandardową zbroją i głową. Każdy cosmetik przyznaje realne bonusy rozgrywki spośród ponad **28 dostępnych**, takich jak podwójny skok, lifesteal, kradzież pieniędzy po zabiciu gracza, odbicie obrażeń, podwójne łupy czy wzmocnienia potionowe. Wszystko jest w pełni konfigurowalne przez pliki YAML.
+
+---
+
+## 🇬🇧 English
+
+KulkoSzafka is a plugin adding a wardrobe mechanic inspired by the Polish server **anarchia.gg**. Players can equip two types of cosmetics — **Pets** and **Costumes** — which have an expiry date and can be extended using in-game currency.
+
+**Pets** are custom entities that follow the player with a hologram. **Costumes** replace the player's appearance with custom-colored armor and a player-head helmet. Every cosmetic grants real gameplay bonuses from a pool of **28+**, such as double jump, lifesteal, money steal on kill, damage reflection, double drops, and potion effects. Everything is fully configurable via YAML files.
+
+---
+
+## ⚙️ Komendy / Commands
+
+| Komenda / Command | Opis / Description |
+|---|---|
+| `/szafka` | Otwiera szafkę / Opens the wardrobe |
+| `/aszafka give <pet\|costume> <id> <czas> <gracz>` | Daje cosmetik graczowi / Gives a cosmetic to a player |
+| `/aszafka reload` | Przeładowuje konfigurację / Reloads configuration |
+| `/aszafka panel` | Otwiera panel admina / Opens admin panel |
+
+## 📋 Wymagania / Requirements
+
+- **Paper** 1.21+
+- **Vault** (ekonomia / economy)

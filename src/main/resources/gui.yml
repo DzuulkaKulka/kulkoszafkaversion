@@ -1,0 +1,168 @@
+﻿title: '&8Szafka'
+rows: 5
+items:
+  active_pet:
+    material: PLAYER_HEAD
+    slot: 15
+    name: ''
+    lore: null
+    action: NONE
+  active_costume:
+    material: CHAINMAIL_CHESTPLATE
+    slot: 11
+    name: ''
+    lore: null
+    action: NONE
+  empty_pet:
+    material: SKELETON_SKULL
+    slot: 15
+    name: '&cBrak peta'
+    lore: null
+    action: NONE
+  empty_costume:
+    material: CHAINMAIL_CHESTPLATE
+    slot: 11
+    name: '&cBrak kostiumu'
+    lore: null
+    action: NONE
+  without_pet:
+    material: RED_STAINED_GLASS_PANE
+    slot: 24
+    name: '&cPeta możesz zdobyć'
+    lore:
+      - '&cpod &4/portfel&4'
+    action: NONE
+  without_costume:
+    material: RED_STAINED_GLASS_PANE
+    slot: 20
+    name: '&cKostiumy możesz zdobyć'
+    lore:
+      - '&cpod &4/portfel&4'
+    action: NONE
+  unequip_pet:
+    material: RED_DYE
+    slot: 14
+    name: '&cZdejmij peta'
+    lore: null
+    action: UNEQUIP_PET
+  unequip_costume:
+    material: RED_DYE
+    slot: 10
+    name: '&cZdejmij kostium'
+    lore: null
+    action: UNEQUIP_COSTUME
+  extend_costume:
+    material: CLOCK
+    slot: 12
+    name: '&aPrzedłuż kostium'
+    lore:
+      - '&7Przycisk do przedłużania czasu'
+      - '&7tego kostiumu.'
+      - ''
+      - '&8» &7Czas: &a{extend_days}d'
+      - '&8» &7Cena: &e{extend_price}$'
+    action: EXTEND_COSTUME
+  extend_costume_selection:
+    material: HOPPER
+    slot: 12
+    name: '&aWybierz przedłużenie kostiumu'
+    lore:
+      - '&7Możesz wybrać, na ile dni'
+      - '&7chcesz przedłużyć ten kostium.'
+      - ''
+      - '&aKliknij, aby wybrać wariant.'
+    action: EXTEND_COSTUME
+  close:
+    material: BARRIER
+    slot: 40
+    name: '&cZamknij'
+    lore: null
+    action: CLOSE
+  pet_expiry:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 24
+    name: '&7Pet wygaśnie: &f{expiry_date}'
+    lore:
+      - '&8» &7Aby przedłużyć czas swojego'
+      - '&8» &agłówkowatego przyjaciela&7 użyj'
+      - '&8» &7przycisku obok!'
+    action: NONE
+  costume_expiry:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 20
+    name: '&7Kostium wygaśnie: &f{expiry_date}'
+    lore:
+      - '&8» &7Aby przedłużyć czas swojego'
+      - '&8» &7kostiumu ''&f{costume}&7'' użyj'
+      - '&8» &7przycisku obok!'
+    action: NONE
+  extend_pet:
+    material: CLOCK
+    slot: 16
+    name: '&aPrzedłuż peta'
+    lore:
+      - '&7Przycisk do przedłużania czasu'
+      - '&7tego peta.'
+      - ''
+      - '&8» &7Czas: &a{extend_days}d'
+      - '&8» &7Cena: &e{extend_price}$'
+    action: EXTEND_PET
+  extend_pet_selection:
+    material: HOPPER
+    slot: 16
+    name: '&aWybierz przedłużenie peta'
+    lore:
+      - '&7Możesz wybrać, na ile dni'
+      - '&7chcesz przedłużyć tego peta.'
+      - ''
+      - '&aKliknij, aby wybrać wariant.'
+    action: EXTEND_PET
+admin:
+  title: '&8Szafka gracza {player}'
+  items:
+    active_pet:
+      material: PLAYER_HEAD
+      slot: 15
+      name: ''
+      lore: null
+      action: NONE
+    active_costume:
+      material: CHAINMAIL_CHESTPLATE
+      slot: 11
+      name: ''
+      lore: null
+      action: NONE
+    empty_pet:
+      material: SKELETON_SKULL
+      slot: 15
+      name: '&7Gracz nie ma peta'
+      lore: null
+      action: NONE
+    empty_costume:
+      material: CHAINMAIL_CHESTPLATE
+      slot: 11
+      name: '&7Gracz nie ma kostiumu'
+      lore: null
+      action: NONE
+    unequip_pet:
+      material: RED_DYE
+      slot: 14
+      name: '&cZdejmij peta graczowi'
+      lore:
+        - '&7Zdjęty przedmiot trafi do'
+        - '&7twojego ekwipunku.'
+      action: UNEQUIP_PET
+    unequip_costume:
+      material: RED_DYE
+      slot: 10
+      name: '&cZdejmij kostium graczowi'
+      lore:
+        - '&7Zdjęty przedmiot trafi do'
+        - '&7twojego ekwipunku.'
+      action: UNEQUIP_COSTUME
+    close:
+      material: BARRIER
+      slot: 40
+      name: '&cZamknij'
+      lore: null
+      action: CLOSE

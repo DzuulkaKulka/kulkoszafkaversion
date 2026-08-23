@@ -1,0 +1,20 @@
+﻿pet_biznesmenik:
+  id: biznesmenik
+  item:
+    material: PLAYER_HEAD
+    value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzE3OWIwODQzMjFjZDY1NmM2MTllODgyNWZiZGRhOTJiZmViZjJlNWFkOWQyYmU1MmE5MGE1M2E2OWM2MjkifX19
+    hologram: '&7[&bBiznesmenik&7] &f{player}'
+    name: '&7Pet &bBiznesmenik'
+    nameWithTime: '&fPet &bBiznesmenik &fna czas &3{time}'
+    glow: false
+    customModelData: 0
+    lore:
+      - '&8Przedmiot pospolity'
+      - ''
+      - '&fOtrzymujesz następujące bonusy:'
+      - ' &8» &cPodwaja &7drop z surowców i farm'
+  powers:
+    doubleDrop: 1.0
+  effects:
+    - ''
+  permissions: []

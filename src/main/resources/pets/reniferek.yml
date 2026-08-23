@@ -1,0 +1,25 @@
+﻿pet_reniferek:
+  id: reniferek
+  item:
+    material: PLAYER_HEAD
+    value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2RkODIzMmQyM2FhMzg3NjFiOTE3MWM0Y2UwZWI1MDgwYzE0NDAyNWZjYTEwNDY0NGMyOThkNWE0NzhkYWJjMyJ9fX0=
+    hologram: '&7[&6Reniferek&7] &f{player}'
+    name: '&7Pet &6Reniferek'
+    nameWithTime: '&fPet &6Reniferek &fna czas &3{time}'
+    glow: false
+    customModelData: 0
+    lore:
+      - '&8Przedmiot eventowy'
+      - ''
+      - '&fOtrzymujesz następujące bonusy:'
+      - ' &8» &7Stały efekt potki &cszybkości I'
+      - ' &8» &cNigdy &7nie stajesz się głodny'
+      - ' &8» &c-50% &7obrażeń od dripstone'
+      - ' &8» &c+1 &7serce'
+  powers:
+    neverHungry: 1.0
+    dripstoneDamageReduction: 50.0
+    healthBoost: 1.0
+  effects:
+    - 'SPEED:1'
+  permissions: []

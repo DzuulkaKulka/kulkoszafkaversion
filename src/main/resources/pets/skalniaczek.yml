@@ -1,0 +1,20 @@
+﻿pet_skalniaczek:
+  id: skalniaczek
+  item:
+    material: PLAYER_HEAD
+    value: e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzk4NWY3MGI1YWM0M2RlNzJhYTgwNzcyZTE0MWU0ZjUzOGIyMzIwYzdhM2IyZWFmM2Q5NGMwOWEzMzI0MTNmMiJ9fX0=
+    hologram: '&7[&bSkalniaczek&7] &f{player}'
+    name: '&7Pet &bSkalniaczek'
+    nameWithTime: '&fPet &bSkalniaczek &fna czas &3{time}'
+    glow: false
+    customModelData: 0
+    lore:
+      - '&8Przedmiot pospolity'
+      - ''
+      - '&fOtrzymujesz następujące bonusy:'
+      - ' &8» &c-50% &7obrażeń od dripstone'
+  powers:
+    dripstoneDamageReduction: 50.0
+  effects:
+    - ''
+  permissions: []
